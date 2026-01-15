@@ -1,0 +1,3 @@
+ERROR
+打开失败: Port: COM7 is not available. No ports are available.
+Use INSTRFIND to determine if other instrument objects are connected to the requested device.
